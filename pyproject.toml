@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp_weather_server"
+name = "iflow-mcp_mcp_weather_server"
 version = "0.6.0"
 authors = [
   { name = "danielshih", email = "dog830228@gmail.com" },
